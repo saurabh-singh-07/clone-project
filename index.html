@@ -4,10 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/style.css">
-    <title>Document</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Facebook</title>
 
 </head>
-<body>
-    <h1 class="text-amber-600">sgsf</h1>
+<body class="bg-gray-100">
+    <div class="container mt-30 flex flex-col sm:flex-row sm:mx-auto items-center justify-center">
+        <div class="left sm:w-100 sm:max-w-100 max-w-85 w-auto">
+            <img  class="w-64 mx-auto sm:mx-0" src="/fblogo.svg" alt="">
+            <p class="sm:text-2xl sm:ml-0 text-xl px-5 ml-4 mb-6">Facebook helps you connect and share with the people in your life.</p>
+        </div>
+        <div class="right flex justify-center flex-col bg-white mx-10 p-3 w-auto sm:w-98  rounded-xl shadow-xl">
+            <input class="border border-gray-300 rounded-sm p-2 mb-3" type="text" placeholder="Email address or phone number" required>
+            <input class="border border-gray-300 rounded-sm p-2 mb-3" type="password" placeholder="Password" required>
+            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 py-2 rounded-sm font-bold text-white text-xl cursor-pointer">Log in</button>
+            <a class="text-blue-500 text-center p-3 hover:underline" href="#">Forgtten password?</a>
+            <hr class="text-gray-300">
+            <button class="mx-auto my-5 bg-green-600 hover:bg-green-700 px-2 py-2 rounded-sm font-bold text-white cursor-pointer" type="submit">Create new account</button>
+        </div>
+    </div>
+
 </body>
 </html>
